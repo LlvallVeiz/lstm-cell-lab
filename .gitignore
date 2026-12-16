@@ -1,0 +1,10 @@
+# Go build artifacts
+/lstm
+*.exe
+*.test
+*.out
+coverage.txt
+
+# Python (preview tooling)
+__pycache__/
+*.pyc
